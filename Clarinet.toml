@@ -5,9 +5,13 @@ authors = []
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
-# epoch = "latest"
+[contracts.git-archaeology-kit]
+path = "contracts/git-archaeology-kit.clar"
+epoch = "latest"
+
+[contracts.migration-safety-net]
+path = "contracts/migration-safety-net.clar"
+epoch = "latest"
 
 [repl.analysis]
 passes = ["check_checker"]
